@@ -175,6 +175,7 @@ const I18N = {
     "support.lead": "Patreon, links and everything else in one place.",
     "support.cta": "Support on Patreon",
     "footer.made": "Built with curiosity and servo motors.",
+    "footer.new": "New version →",
   },
   pt: {
     "nav.projects": "Projetos",
@@ -225,5 +226,6 @@ const I18N = {
     "support.lead": "Patreon, links e tudo mais em um só lugar.",
     "support.cta": "Apoiar no Patreon",
     "footer.made": "Feito com curiosidade e servomotores.",
+    "footer.new": "Nova versão →",
   },
 };
